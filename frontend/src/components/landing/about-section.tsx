@@ -222,7 +222,7 @@ export function AboutSection({ scrollYProgress }: AboutSectionProps) {
               </div>
 
               {/* Supporting Operational Metrics Strip with Verdona Count-Up Animation */}
-              <div className="grid grid-cols-3 gap-3 sm:gap-6 border-t border-slate-200/90 dark:border-slate-800/90 py-5 transition-colors">
+              <div className="grid grid-cols-3 gap-3 sm:gap-6 border-t border-slate-200/90 dark:border-slate-800/90 py-5 transition-colors lg:-ml-16 lg:pl-16">
                 <div className="space-y-1">
                   <div className="text-3xl sm:text-4xl font-normal font-serif text-brand-midnight dark:text-white leading-none">
                     <CountUpNumber value={94.2} decimals={1} suffix="%" duration={1800} />
