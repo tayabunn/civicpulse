@@ -262,7 +262,7 @@ export function AboutSection({ scrollYProgress }: AboutSectionProps) {
             {/* Bottom Visual Duo: Slider Photo Card + Dark Metric Card pinned at bottom line */}
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 pt-1 mt-auto">
               {/* Photo Card with Pagination Dots */}
-              <div className="relative rounded-3xl overflow-hidden h-[220px] sm:h-[245px] shadow-md border-2 border-white dark:border-slate-800 bg-slate-900 group">
+              <div className="relative rounded-3xl overflow-hidden h-[220px] sm:h-[245px] shadow-md bg-slate-900 group">
                 <Image
                   src={SLIDES[activeSlide].image}
                   alt={SLIDES[activeSlide].title}
