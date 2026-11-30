@@ -287,9 +287,9 @@ export function AboutPageContent() {
         <div className="w-[80%] mx-auto space-y-14">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-stretch">
             {/* Left Photo & Stat Collage */}
-            <div className="lg:col-span-6 space-y-4">
-              <div className="grid grid-cols-12 gap-4 items-stretch">
-                <div className="col-span-6 relative h-52 sm:h-60 rounded-lg overflow-hidden border border-[#D5DAE3] dark:border-[#232F46] shadow-sm">
+            <div className="lg:col-span-6 flex flex-col gap-4">
+              <div className="grid grid-cols-12 gap-4 items-stretch lg:flex-1 lg:min-h-0">
+                <div className="col-span-6 relative h-52 sm:h-60 lg:h-auto rounded-lg overflow-hidden border border-[#D5DAE3] dark:border-[#232F46] shadow-sm">
                   <Image
                     src="/about-road-works.jpg"
                     alt="Municipal road maintenance crew"
@@ -321,7 +321,7 @@ export function AboutPageContent() {
                 </div>
               </div>
 
-              <div className="relative h-48 sm:h-56 rounded-lg overflow-hidden border border-[#D5DAE3] dark:border-[#232F46] shadow-sm">
+              <div className="relative h-48 sm:h-56 lg:h-auto lg:flex-1 lg:min-h-0 rounded-lg overflow-hidden border border-[#D5DAE3] dark:border-[#232F46] shadow-sm">
                 <Image
                   src="/about-gis-dispatch.jpg"
                   alt="GIS dispatch operations center"
