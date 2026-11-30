@@ -11,7 +11,7 @@ export function FaqsPageContent() {
   return (
     <div className="font-sans">
       {/* 1. FULL-BLEED FAQ HERO (Matching /about, /services, /features & /portals) */}
-      <section className="relative overflow-hidden pt-32 pb-16 sm:pt-36 sm:pb-24 min-h-[640px] flex items-center border-b border-[#D5DAE3] dark:border-[#232F46]">
+      <section className="relative overflow-hidden pt-32 pb-16 sm:pt-36 sm:pb-24 min-h-[640px] flex items-center">
         <div className="absolute inset-0 z-0 overflow-hidden">
           <Image
             src="/about-gis-dispatch.jpg"
@@ -119,8 +119,24 @@ export function FaqsPageContent() {
         </div>
       </section>
 
-      {/* 2. INTERACTIVE FAQ LIST */}
-      <FAQSection />
+      {/* 2. INTERACTIVE FAQ LIST WITH TOP CURVY SHAPE (Matching Home Features Section) */}
+      <div className="relative">
+        <div className="absolute top-0 inset-x-0 w-full pointer-events-none overflow-hidden leading-none z-10 flex justify-center">
+          <svg
+            viewBox="0 0 992 52"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+            className="w-[94%] sm:w-[88%] lg:w-[78%] sm:max-w-2xl lg:max-w-4xl h-8 sm:h-10 lg:h-12 drop-shadow-[0_4px_16px_rgba(0,0,0,0.08)]"
+            preserveAspectRatio="none"
+          >
+            <path
+              d="M0 0H992H937.518C910.429 0 884.499 10.9901 865.66 30.456L859.547 36.772C850.128 46.5049 837.163 52 823.618 52H164.801C150.309 52 136.541 45.6684 127.108 34.6667C108.244 12.6631 80.7071 0 51.7238 0H0Z"
+              className="fill-[#e2fa6b] dark:fill-[#0B0F17] transition-colors duration-300"
+            />
+          </svg>
+        </div>
+        <FAQSection />
+      </div>
     </div>
   );
 }
