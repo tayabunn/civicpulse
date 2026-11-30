@@ -184,7 +184,7 @@ export function ContactPageContent() {
         <div className="relative z-10 w-[80%] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
           <div className="contact-reveal lg:col-span-7 space-y-6">
             <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-mono font-bold uppercase tracking-wider bg-[#e2fa6b] text-[#202B45]">
-              <Sparkles size={13} /> Civic Dispatch Desk • Lines Open
+               Civic Dispatch Desk • Lines Open
             </span>
 
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold font-display text-[#202B45] dark:text-white tracking-tight leading-[1.08]">
