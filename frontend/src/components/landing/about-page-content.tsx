@@ -230,7 +230,11 @@ export function AboutPageContent() {
                 </span>
               </div>
 
-              <div className="grid grid-cols-2 pt-1">
+              <div className="relative grid grid-cols-2 pt-1">
+                <span
+                  aria-hidden="true"
+                  className="absolute left-1/2 top-1 -bottom-5 border-l border-dashed border-[#D5DAE3] dark:border-[#232F46]"
+                />
                 <div className="p-4">
                   <p className="text-3xl font-bold font-display text-[#202B45] dark:text-white">
                     10k+
@@ -239,7 +243,7 @@ export function AboutPageContent() {
                     Active Citizens
                   </p>
                 </div>
-                <div className="p-4 border-l border-dashed border-[#D5DAE3] dark:border-[#232F46]">
+                <div className="p-4">
                   <p className="text-3xl font-bold font-display text-[#315CFF] dark:text-[#6280FF]">
                     94.2%
                   </p>
@@ -255,7 +259,7 @@ export function AboutPageContent() {
                     Reports Tracked
                   </p>
                 </div>
-                <div className="p-4 border-t border-l border-dashed border-[#D5DAE3] dark:border-[#232F46]">
+                <div className="p-4 border-t border-dashed border-[#D5DAE3] dark:border-[#232F46]">
                   <p className="text-3xl font-bold font-display text-[#315CFF] dark:text-[#6280FF]">
                     18.5 hrs
                   </p>
