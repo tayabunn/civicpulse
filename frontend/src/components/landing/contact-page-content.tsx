@@ -282,7 +282,7 @@ export function ContactPageContent() {
                 className={`p-6 rounded-2xl flex flex-col justify-between space-y-6 ${
                   line.featured
                     ? 'bg-[#315CFF] text-white'
-                    : 'bg-[#F7F5EF] dark:bg-[#141B29] text-[#202B45] dark:text-white'
+                    : 'bg-white dark:bg-[#141B29] text-[#202B45] dark:text-white border border-[#D5DAE3] dark:border-[#232F46] shadow-sm'
                 }`}
               >
                 <div className="space-y-3">
