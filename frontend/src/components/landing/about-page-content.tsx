@@ -7,6 +7,7 @@ import { gsap } from 'gsap';
 import { useGSAP } from '@gsap/react';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import {
+  ArrowLeft,
   ArrowRight,
   Check,
   Plus,
@@ -283,7 +284,7 @@ export function AboutPageContent() {
       {/* 2. WHY CHOOSE US / VISION COLLAGE + 3-COLUMN STATS */}
       <section className="py-12 sm:py-16 bg-[#F7F5EF] dark:bg-[#0B0F17]">
         <div className="w-[80%] mx-auto space-y-14">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-stretch">
             {/* Left Photo & Stat Collage */}
             <div className="lg:col-span-6 space-y-4">
               <div className="grid grid-cols-12 gap-4 items-stretch">
@@ -331,20 +332,20 @@ export function AboutPageContent() {
             </div>
 
             {/* Right Vision & Pillars */}
-            <div className="lg:col-span-6 space-y-5">
+            <div className="lg:col-span-6 flex flex-col gap-5">
               <div>
                 <span className="inline-flex items-center justify-center px-5 h-9 rounded-full border border-[#315CFF]/35 dark:border-[#315CFF]/45 bg-transparent text-[#315CFF] dark:text-[#6280FF] text-[16px] font-sans font-medium">
                   Our Vision
                 </span>
               </div>
-              <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold font-display text-[#202B45] dark:text-white tracking-tight leading-[1.12]">
+              <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold font-display text-[#202B45] dark:text-white tracking-tight leading-[1.3]">
                 Committed to safer streets through integrity and swift action.
               </h2>
               <p className="text-base sm:text-lg text-[#4B5568] dark:text-slate-300 leading-relaxed">
                 We envision a connected city where residents feel heard, municipal teams operate with real-time precision, and every public repair is backed by visible proof.
               </p>
 
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2 mt-auto">
                 {[
                   'Community Engagement & Inclusivity',
                   'Sustainable Urban Infrastructure',
@@ -414,7 +415,7 @@ export function AboutPageContent() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
             <div className="lg:col-span-5 relative h-72 sm:h-80 rounded-lg overflow-hidden border border-[#D5DAE3] dark:border-[#232F46] shadow-md">
               <Image
                 src={activeMilestone.image}
@@ -425,7 +426,7 @@ export function AboutPageContent() {
               />
             </div>
 
-            <div className="lg:col-span-7 p-6 sm:p-8 rounded-lg bg-[#F7F5EF] dark:bg-[#141B29] space-y-6">
+            <div className="lg:col-span-7 p-6 sm:p-8 rounded-lg bg-white dark:bg-[#141B29] flex flex-col justify-between gap-6">
               <div className="flex flex-wrap gap-2">
                 {TIMELINE_MILESTONES.map((m, idx) => (
                   <button
@@ -443,13 +444,47 @@ export function AboutPageContent() {
                 ))}
               </div>
 
-              <div className="space-y-2 pt-2">
+              <div className="space-y-2">
                 <h3 className="text-2xl font-bold font-display text-[#202B45] dark:text-white">
                   {activeMilestone.title}
                 </h3>
                 <p className="text-sm sm:text-base text-[#4B5568] dark:text-slate-300 leading-relaxed">
                   {activeMilestone.desc}
                 </p>
+              </div>
+
+              <div className="pt-4 border-t border-dashed border-[#D5DAE3] dark:border-[#232F46] flex items-center justify-between gap-4">
+                <div className="flex items-center gap-3">
+                  <span className="text-xs font-mono font-bold text-[#315CFF] dark:text-[#6280FF]">
+                    {String(activeYearIndex + 1).padStart(2, '0')} / {String(TIMELINE_MILESTONES.length).padStart(2, '0')}
+                  </span>
+                  <div className="w-24 h-1 rounded-full bg-[#E7E9EF] dark:bg-[#232F46] overflow-hidden">
+                    <div
+                      className="h-full rounded-full bg-[#315CFF] dark:bg-[#6280FF] transition-all duration-300"
+                      style={{ width: `${((activeYearIndex + 1) / TIMELINE_MILESTONES.length) * 100}%` }}
+                    />
+                  </div>
+                </div>
+                <div className="flex items-center gap-2">
+                  <button
+                    type="button"
+                    aria-label="Previous milestone"
+                    onClick={() =>
+                      setActiveYearIndex((prev) => (prev - 1 + TIMELINE_MILESTONES.length) % TIMELINE_MILESTONES.length)
+                    }
+                    className="w-8 h-8 rounded-full border border-[#D5DAE3] dark:border-[#232F46] text-[#202B45] dark:text-white flex items-center justify-center hover:bg-[#315CFF] hover:border-[#315CFF] hover:text-white transition-colors"
+                  >
+                    <ArrowLeft size={14} />
+                  </button>
+                  <button
+                    type="button"
+                    aria-label="Next milestone"
+                    onClick={() => setActiveYearIndex((prev) => (prev + 1) % TIMELINE_MILESTONES.length)}
+                    className="w-8 h-8 rounded-full border border-[#D5DAE3] dark:border-[#232F46] text-[#202B45] dark:text-white flex items-center justify-center hover:bg-[#315CFF] hover:border-[#315CFF] hover:text-white transition-colors"
+                  >
+                    <ArrowRight size={14} />
+                  </button>
+                </div>
               </div>
             </div>
           </div>
