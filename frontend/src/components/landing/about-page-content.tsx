@@ -11,6 +11,7 @@ import {
   ArrowRight,
   Check,
   Plus,
+  ShieldCheck,
   X,
   Sparkles,
 } from 'lucide-react';
@@ -332,7 +333,7 @@ export function AboutPageContent() {
             </div>
 
             {/* Right Vision & Pillars */}
-            <div className="lg:col-span-6 flex flex-col gap-5">
+            <div className="lg:col-span-6 flex flex-col justify-between gap-5">
               <div>
                 <span className="inline-flex items-center justify-center px-5 h-9 rounded-full border border-[#315CFF]/35 dark:border-[#315CFF]/45 bg-transparent text-[#315CFF] dark:text-[#6280FF] text-[16px] font-sans font-medium">
                   Our Vision
@@ -345,7 +346,21 @@ export function AboutPageContent() {
                 We envision a connected city where residents feel heard, municipal teams operate with real-time precision, and every public repair is backed by visible proof.
               </p>
 
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2 mt-auto">
+              <div className="flex items-center gap-3 p-3.5 rounded-lg bg-[#e2fa6b]/20 dark:bg-[#e2fa6b]/10 border border-[#e2fa6b]/50 dark:border-[#e2fa6b]/20">
+                <span className="w-9 h-9 rounded-md bg-[#315CFF] text-white flex items-center justify-center shrink-0">
+                  <ShieldCheck size={16} />
+                </span>
+                <div className="min-w-0">
+                  <p className="text-[11px] font-mono font-bold uppercase tracking-wider text-[#315CFF] dark:text-[#6280FF]">
+                    Our Commitment
+                  </p>
+                  <p className="text-sm font-semibold text-[#202B45] dark:text-white leading-snug">
+                    Photo-verified closure on every work order.
+                  </p>
+                </div>
+              </div>
+
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
                 {[
                   'Community Engagement & Inclusivity',
                   'Sustainable Urban Infrastructure',
