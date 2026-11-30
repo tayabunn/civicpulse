@@ -187,7 +187,7 @@ export function AboutPageContent() {
         <div className="relative z-10 w-[80%] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
           <div className="about-reveal lg:col-span-7 space-y-6">
             <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-mono font-bold uppercase tracking-wider bg-[#e2fa6b] text-[#202B45]">
-              <Sparkles size={13} /> CivicPulse Smart Grid • About Us
+             CivicPulse Smart Grid • About Us
             </span>
 
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold font-display text-[#202B45] dark:text-white tracking-tight leading-[1.08]">
@@ -230,11 +230,7 @@ export function AboutPageContent() {
                 </span>
               </div>
 
-              <div className="relative grid grid-cols-2 gap-4 pt-1">
-                <span
-                  aria-hidden="true"
-                  className="absolute left-[36%] top-4 -bottom-5 border-l border-dashed border-[#D5DAE3] dark:border-[#232F46]"
-                />
+              <div className="grid grid-cols-2 pt-1">
                 <div className="p-4">
                   <p className="text-3xl font-bold font-display text-[#202B45] dark:text-white">
                     10k+
@@ -243,12 +239,28 @@ export function AboutPageContent() {
                     Active Citizens
                   </p>
                 </div>
-                <div className="p-4">
+                <div className="p-4 border-l border-dashed border-[#D5DAE3] dark:border-[#232F46]">
                   <p className="text-3xl font-bold font-display text-[#315CFF] dark:text-[#6280FF]">
                     94.2%
                   </p>
                   <p className="text-xs text-[#606B7D] dark:text-slate-400 mt-0.5">
                     SLA Compliance
+                  </p>
+                </div>
+                <div className="p-4 border-t border-dashed border-[#D5DAE3] dark:border-[#232F46]">
+                  <p className="text-3xl font-bold font-display text-[#202B45] dark:text-white">
+                    108+
+                  </p>
+                  <p className="text-xs text-[#606B7D] dark:text-slate-400 mt-0.5">
+                    Reports Tracked
+                  </p>
+                </div>
+                <div className="p-4 border-t border-l border-dashed border-[#D5DAE3] dark:border-[#232F46]">
+                  <p className="text-3xl font-bold font-display text-[#315CFF] dark:text-[#6280FF]">
+                    18.5 hrs
+                  </p>
+                  <p className="text-xs text-[#606B7D] dark:text-slate-400 mt-0.5">
+                    Avg Dispatch Time
                   </p>
                 </div>
               </div>
