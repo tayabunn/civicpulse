@@ -121,7 +121,7 @@ export function Navbar() {
             <button
               type="button"
               onClick={() => dispatch(toggleTheme())}
-              className="w-11 h-11 rounded-full flex items-center justify-center bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 active:scale-95 transition-all text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 shadow-sm"
+              className="w-11 h-11 rounded-full flex items-center justify-center bg-transparent active:scale-95 transition-all text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700"
               title={`Switch to ${theme === 'light' ? 'Dark' : 'Light'} Mode`}
               aria-label="Toggle theme mode"
             >
