@@ -186,7 +186,7 @@ export function AboutPageContent() {
           <div className="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-[#e2fa6b] dark:from-[#0B0F17] to-transparent transition-colors duration-300" />
         </div>
 
-        <div className="relative z-10 w-[80%] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        <div className="relative z-10 w-[86%] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
           <div className="about-reveal lg:col-span-7 space-y-6">
             <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-mono font-bold uppercase tracking-wider bg-[#e2fa6b] text-[#202B45]">
              CivicPulse Smart Grid • About Us
@@ -284,7 +284,7 @@ export function AboutPageContent() {
 
       {/* 2. WHY CHOOSE US / VISION COLLAGE + 3-COLUMN STATS */}
       <section className="py-12 sm:py-16 bg-[#F7F5EF] dark:bg-[#0B0F17]">
-        <div className="w-[80%] mx-auto space-y-14">
+        <div className="w-[86%] mx-auto space-y-14">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-stretch">
             {/* Left Photo & Stat Collage */}
             <div className="lg:col-span-6 flex flex-col gap-4">
@@ -415,7 +415,7 @@ export function AboutPageContent() {
 
       {/* 3. OUR EVOLUTION TIMELINE (YEAR PILLS) */}
       <section className="py-16 sm:py-20 bg-[#F7F5F0] dark:bg-[#0E1420]">
-        <div className="w-[80%] mx-auto space-y-10">
+        <div className="w-[86%] mx-auto space-y-10">
           <div className="text-center max-w-3xl mx-auto space-y-2">
             <div>
               <span className="inline-flex items-center justify-center px-5 h-9 rounded-full border border-[#315CFF]/35 dark:border-[#315CFF]/45 bg-transparent text-[#315CFF] dark:text-[#6280FF] text-[16px] font-sans font-medium">
@@ -508,7 +508,7 @@ export function AboutPageContent() {
 
       {/* 4. OUR MISSION (DARK MIDNIGHT 4-CARD SECTION) */}
       <section className="py-16 sm:py-20 bg-[#202B45] dark:bg-[#0B0F17] text-white">
-        <div className="w-[80%] mx-auto space-y-10">
+        <div className="w-[86%] mx-auto space-y-10">
           <div className="text-center max-w-3xl mx-auto space-y-2">
             <div>
               <span className="inline-flex items-center justify-center px-5 h-9 rounded-full border border-[#e2fa6b]/45 bg-transparent text-[#e2fa6b] text-[16px] font-sans font-medium">
@@ -550,7 +550,7 @@ export function AboutPageContent() {
 
       {/* 5. OUR VALUES (NUMBERED 1-4 + EDITORIAL PHOTO) */}
       <section className="py-16 sm:py-20 bg-[#F7F5EF] dark:bg-[#0E1420]">
-        <div className="w-[80%] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        <div className="w-[86%] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
           <div className="lg:col-span-6 space-y-6">
             <div className="space-y-2">
               <div>
@@ -597,7 +597,7 @@ export function AboutPageContent() {
 
       {/* 6. LEADERSHIP MESSAGE & IMPACT HIGHLIGHT CARD */}
       <section className="py-16 sm:py-20 bg-[#F7F5F0] dark:bg-[#0B0F17]">
-        <div className="w-[80%] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <div className="w-[86%] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
           <div className="lg:col-span-7 space-y-5">
             <span className="inline-flex items-center justify-center px-5 h-9 rounded-full border border-[#315CFF]/35 dark:border-[#315CFF]/45 bg-transparent text-[#315CFF] dark:text-[#6280FF] text-[16px] font-sans font-medium">
               Leadership Note
@@ -656,7 +656,7 @@ export function AboutPageContent() {
 
       {/* 7. DEDICATED TEAM & COMMON QUESTIONS */}
       <section className="py-16 sm:py-20 bg-[#F7F5EF] dark:bg-[#0E1420]">
-        <div className="w-[80%] mx-auto space-y-16">
+        <div className="w-[86%] mx-auto space-y-16">
           {/* Team */}
           <div className="space-y-10">
             <div className="text-center max-w-3xl mx-auto space-y-2">
