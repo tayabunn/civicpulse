@@ -194,8 +194,12 @@ export function PortalsPageContent() {
                 </span>
               </div>
 
-              <div className="grid grid-cols-2 gap-4 pt-1">
-                <div className="p-4 rounded-lg bg-[#F7F5EF] dark:bg-[#1B2435] border border-[#D5DAE3] dark:border-[#232F46]">
+              <div className="relative grid grid-cols-2 pt-1">
+                <span
+                  aria-hidden="true"
+                  className="absolute left-1/2 top-1 -bottom-5 border-l border-dashed border-[#D5DAE3] dark:border-[#232F46]"
+                />
+                <div className="p-4">
                   <p className="text-3xl font-bold font-display text-[#202B45] dark:text-white">
                     4
                   </p>
@@ -203,12 +207,28 @@ export function PortalsPageContent() {
                     Role-Based Portals
                   </p>
                 </div>
-                <div className="p-4 rounded-lg bg-[#F7F5EF] dark:bg-[#1B2435] border border-[#D5DAE3] dark:border-[#232F46]">
+                <div className="p-4">
                   <p className="text-3xl font-bold font-display text-[#315CFF] dark:text-[#6280FF]">
                     2FA
                   </p>
                   <p className="text-xs text-[#606B7D] dark:text-slate-400 mt-0.5">
                     Every Sign-In
+                  </p>
+                </div>
+                <div className="p-4 border-t border-dashed border-[#D5DAE3] dark:border-[#232F46]">
+                  <p className="text-3xl font-bold font-display text-[#202B45] dark:text-white">
+                    94.2%
+                  </p>
+                  <p className="text-xs text-[#606B7D] dark:text-slate-400 mt-0.5">
+                    SLA Compliance
+                  </p>
+                </div>
+                <div className="p-4 border-t border-dashed border-[#D5DAE3] dark:border-[#232F46]">
+                  <p className="text-3xl font-bold font-display text-[#315CFF] dark:text-[#6280FF]">
+                    30+
+                  </p>
+                  <p className="text-xs text-[#606B7D] dark:text-slate-400 mt-0.5">
+                    Wards Connected
                   </p>
                 </div>
               </div>
