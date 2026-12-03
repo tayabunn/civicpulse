@@ -321,7 +321,7 @@ export function AboutPageContent() {
                 </div>
               </div>
 
-              <div className="relative h-48 sm:h-56 lg:h-auto lg:flex-1 lg:min-h-0 rounded-lg overflow-hidden border border-[#D5DAE3] dark:border-[#232F46] shadow-sm">
+              <div className="relative h-48 sm:h-56 lg:h-auto lg:flex-1 lg:min-h-0 rounded-lg overflow-hidden">
                 <Image
                   src="/about-gis-dispatch.jpg"
                   alt="GIS dispatch operations center"
@@ -346,7 +346,7 @@ export function AboutPageContent() {
                 We envision a connected city where residents feel heard, municipal teams operate with real-time precision, and every public repair is backed by visible proof.
               </p>
 
-              <div className="flex items-center gap-3 p-3.5 rounded-lg bg-[#e2fa6b]/20 dark:bg-[#e2fa6b]/10 border border-[#e2fa6b]/50 dark:border-[#e2fa6b]/20">
+              <div className="flex items-center gap-3 p-3.5 rounded-lg bg-[#e2fa6b]/20 dark:bg-[#e2fa6b]/10">
                 <span className="w-9 h-9 rounded-md bg-[#315CFF] text-white flex items-center justify-center shrink-0">
                   <ShieldCheck size={16} />
                 </span>
@@ -533,7 +533,7 @@ export function AboutPageContent() {
                   <h3 className="text-xl font-bold font-display text-white">{card.title}</h3>
                   <p className="text-sm text-slate-300 leading-relaxed">{card.desc}</p>
                 </div>
-                <div className="sm:col-span-5 relative h-36 rounded-lg overflow-hidden border border-white/10">
+                <div className="sm:col-span-5 relative h-36 rounded-lg overflow-hidden">
                   <Image
                     src={card.image}
                     alt={card.title}
@@ -548,48 +548,50 @@ export function AboutPageContent() {
         </div>
       </section>
 
-      {/* 5. OUR VALUES (NUMBERED 1-4 + EDITORIAL PHOTO) */}
+      {/* 5. OUR VALUES (CENTERED HEADER + NUMBERED 1-4 + EDITORIAL PHOTO) */}
       <section className="py-16 sm:py-20 bg-[#F7F5EF] dark:bg-[#0E1420]">
-        <div className="w-[86%] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
-          <div className="lg:col-span-6 space-y-6">
-            <div className="space-y-2">
-              <div>
-                <span className="inline-flex items-center justify-center px-5 h-9 rounded-full border border-[#315CFF]/35 dark:border-[#315CFF]/45 bg-transparent text-[#315CFF] dark:text-[#6280FF] text-[16px] font-sans font-medium">
-                  Our Values
-                </span>
-              </div>
-              <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold font-display text-[#202B45] dark:text-white tracking-tight">
-                Values That Guide Us
-              </h2>
-              <p className="text-base sm:text-lg text-[#4B5568] dark:text-slate-300 leading-relaxed">
-                Integrity drives us to uphold honesty and measurable accountability in every civic action.
-              </p>
+        <div className="w-[86%] mx-auto space-y-10">
+          <div className="text-center max-w-3xl mx-auto space-y-2 mb-6 sm:mb-8">
+            <div>
+              <span className="inline-flex items-center justify-center px-5 h-9 rounded-full border border-[#315CFF]/35 dark:border-[#315CFF]/45 bg-transparent text-[#315CFF] dark:text-[#6280FF] text-[16px] font-sans font-medium">
+                Our Values
+              </span>
             </div>
-
-            <div className="divide-y divide-[#D5DAE3] dark:divide-[#232F46]">
-              {CORE_VALUES.map((val) => (
-                <div key={val.num} className="py-4 flex items-start gap-4">
-                  <span className="w-8 h-8 rounded-full border border-[#315CFF]/40 text-[#315CFF] dark:text-[#6280FF] font-mono font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">
-                    {val.num}
-                  </span>
-                  <div>
-                    <h3 className="text-base font-bold text-[#202B45] dark:text-white">{val.title}</h3>
-                    <p className="text-sm text-[#4B5568] dark:text-slate-300 mt-0.5">{val.desc}</p>
-                  </div>
-                </div>
-              ))}
-            </div>
+            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold font-display text-[#202B45] dark:text-white tracking-tight">
+              Values That Guide Us
+            </h2>
+            <p className="text-base sm:text-lg text-[#4B5568] dark:text-slate-300 leading-relaxed">
+              Integrity drives us to uphold honesty and measurable accountability in every civic action.
+            </p>
           </div>
 
-          <div className="lg:col-span-6">
-            <div className="relative h-80 sm:h-[420px] rounded-lg overflow-hidden border border-[#D5DAE3] dark:border-[#232F46] shadow-lg">
-              <Image
-                src="/about-emergency-response.jpg"
-                alt="Municipal field response values in action"
-                fill
-                sizes="(max-width: 1024px) 100vw, 50vw"
-                className="object-cover"
-              />
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+            <div className="lg:col-span-6">
+              <div className="divide-y divide-[#D5DAE3] dark:divide-[#232F46]">
+                {CORE_VALUES.map((val) => (
+                  <div key={val.num} className="py-4 flex items-start gap-4">
+                    <span className="w-8 h-8 rounded-full border border-[#315CFF]/40 text-[#315CFF] dark:text-[#6280FF] font-mono font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">
+                      {val.num}
+                    </span>
+                    <div>
+                      <h3 className="text-base font-bold text-[#202B45] dark:text-white">{val.title}</h3>
+                      <p className="text-sm text-[#4B5568] dark:text-slate-300 mt-0.5">{val.desc}</p>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            <div className="lg:col-span-6">
+              <div className="relative h-80 sm:h-[420px] rounded-lg overflow-hidden">
+                <Image
+                  src="/about-emergency-response.jpg"
+                  alt="Municipal field response values in action"
+                  fill
+                  sizes="(max-width: 1024px) 100vw, 50vw"
+                  className="object-cover"
+                />
+              </div>
             </div>
           </div>
         </div>
@@ -640,7 +642,7 @@ export function AboutPageContent() {
                 <p className="text-xs text-white/85">Connected Across Dhaka</p>
               </div>
             </div>
-            <div className="flex items-center justify-between gap-4 p-4 rounded-lg bg-[#F7F5EF] dark:bg-[#141B29] border border-[#D5DAE3] dark:border-[#232F46]">
+            <div className="flex items-center justify-between gap-4 p-4 rounded-lg bg-white dark:bg-[#141B29]">
               <p className="text-sm font-semibold text-[#202B45] dark:text-white">
                 We believe an engaged community is a stronger city.
               </p>
@@ -685,7 +687,7 @@ export function AboutPageContent() {
                       alt={member.name}
                       fill
                       sizes="(max-width: 640px) 100vw, 25vw"
-                      className="object-cover"
+                      className="object-cover object-top"
                     />
                   </div>
                   <div className="p-4 flex items-center justify-between gap-2">
