@@ -416,7 +416,7 @@ export function AboutPageContent() {
       {/* 3. OUR EVOLUTION TIMELINE (YEAR PILLS) */}
       <section className="py-16 sm:py-20 bg-[#F7F5F0] dark:bg-[#0E1420]">
         <div className="w-[86%] mx-auto space-y-10">
-          <div className="text-center max-w-3xl mx-auto space-y-2">
+          <div className="text-center max-w-5xl mx-auto space-y-2">
             <div>
               <span className="inline-flex items-center justify-center px-5 h-9 rounded-full border border-[#315CFF]/35 dark:border-[#315CFF]/45 bg-transparent text-[#315CFF] dark:text-[#6280FF] text-[16px] font-sans font-medium">
                 Our Journey
@@ -507,16 +507,16 @@ export function AboutPageContent() {
       </section>
 
       {/* 4. OUR MISSION (DARK MIDNIGHT 4-CARD SECTION) */}
-      <section className="py-16 sm:py-20 bg-[#202B45] dark:bg-[#0B0F17] text-white">
+      <section className="py-16 sm:py-20 bg-[#182238] dark:bg-[#0B0F17] text-white">
         <div className="w-[86%] mx-auto space-y-10">
-          <div className="text-center max-w-3xl mx-auto space-y-2">
+          <div className="text-center max-w-5xl mx-auto space-y-2">
             <div>
               <span className="inline-flex items-center justify-center px-5 h-9 rounded-full border border-[#e2fa6b]/45 bg-transparent text-[#e2fa6b] text-[16px] font-sans font-medium">
                 Our Mission
               </span>
             </div>
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold font-display text-white tracking-tight">
-              Making City Governance Open &amp; Simple
+              Open, Simple City Governance
             </h2>
             <p className="text-base sm:text-lg text-slate-300 leading-relaxed">
               Four foundational commitments that guide every department manager, field engineer, and dispatch desk.
@@ -527,7 +527,7 @@ export function AboutPageContent() {
             {MISSION_CARDS.map((card) => (
               <div
                 key={card.title}
-                className="p-5 sm:p-6 rounded-lg bg-[#182238] dark:bg-[#141B29] grid grid-cols-1 sm:grid-cols-12 gap-5 items-center"
+                className="p-5 sm:p-6 rounded-lg bg-[#202B45] dark:bg-[#141B29] grid grid-cols-1 sm:grid-cols-12 gap-5 items-center"
               >
                 <div className="sm:col-span-7 space-y-2">
                   <h3 className="text-xl font-bold font-display text-white">{card.title}</h3>
@@ -642,16 +642,6 @@ export function AboutPageContent() {
                 <p className="text-xs text-white/85">Connected Across Dhaka</p>
               </div>
             </div>
-            <div className="flex items-center justify-between gap-4 p-4 rounded-lg bg-white dark:bg-[#141B29]">
-              <p className="text-sm font-semibold text-[#202B45] dark:text-white">
-                We believe an engaged community is a stronger city.
-              </p>
-              <Link href="/citizen/create" className="shrink-0">
-                <Button size="sm" className="rounded-lg bg-[#e2fa6b] hover:bg-[#d5f055] text-[#202B45] font-bold">
-                  Get Involved
-                </Button>
-              </Link>
-            </div>
           </div>
         </div>
       </section>
@@ -661,7 +651,7 @@ export function AboutPageContent() {
         <div className="w-[86%] mx-auto space-y-16">
           {/* Team */}
           <div className="space-y-10">
-            <div className="text-center max-w-3xl mx-auto space-y-2">
+            <div className="text-center max-w-5xl mx-auto space-y-2">
               <div>
                 <span className="inline-flex items-center justify-center px-5 h-9 rounded-full border border-[#315CFF]/35 dark:border-[#315CFF]/45 bg-transparent text-[#315CFF] dark:text-[#6280FF] text-[16px] font-sans font-medium">
                   Our Team
@@ -710,7 +700,7 @@ export function AboutPageContent() {
 
           {/* FAQs */}
           <div className="space-y-8 pt-6">
-            <div className="text-center max-w-3xl mx-auto space-y-2">
+            <div className="text-center max-w-5xl mx-auto space-y-2">
               <div>
                 <span className="inline-flex items-center justify-center px-5 h-9 rounded-full border border-[#315CFF]/35 dark:border-[#315CFF]/45 bg-transparent text-[#315CFF] dark:text-[#6280FF] text-[16px] font-sans font-medium">
                   FAQs
