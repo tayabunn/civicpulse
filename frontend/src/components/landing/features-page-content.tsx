@@ -552,7 +552,7 @@ export function FeaturesPageContent() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 items-start">
             {FEATURE_FAQS.map((item, idx) => {
               const isOpen = openFaq === idx;
               return (
