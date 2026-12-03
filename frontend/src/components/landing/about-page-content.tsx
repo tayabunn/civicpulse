@@ -346,7 +346,7 @@ export function AboutPageContent() {
                 We envision a connected city where residents feel heard, municipal teams operate with real-time precision, and every public repair is backed by visible proof.
               </p>
 
-              <div className="flex items-center gap-3 p-3.5 rounded-lg bg-[#e2fa6b]/20 dark:bg-[#e2fa6b]/10">
+              <div className="flex items-center gap-3 p-3.5 rounded-lg bg-white dark:bg-[#141B29]">
                 <span className="w-9 h-9 rounded-md bg-[#315CFF] text-white flex items-center justify-center shrink-0">
                   <ShieldCheck size={16} />
                 </span>
