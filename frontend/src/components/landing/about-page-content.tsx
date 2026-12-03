@@ -393,7 +393,7 @@ export function AboutPageContent() {
                 Verified municipal incident reports tracked across Dhaka wards.
               </p>
             </div>
-            <div className="sm:text-center">
+            <div className="sm:text-left">
               <p className="text-4xl sm:text-5xl font-bold font-display text-[#315CFF] dark:text-[#6280FF]">
                 94.2%
               </p>
@@ -401,7 +401,7 @@ export function AboutPageContent() {
                 Citywide SLA compliance rate with photo-verified field closure.
               </p>
             </div>
-            <div className="sm:text-right">
+            <div className="sm:text-left">
               <p className="text-4xl sm:text-5xl font-bold font-display text-[#202B45] dark:text-white">
                 30+
               </p>
