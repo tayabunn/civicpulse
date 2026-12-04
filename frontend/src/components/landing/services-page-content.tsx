@@ -396,7 +396,7 @@ export function ServicesPageContent() {
               return (
                 <div
                   key={service.title}
-                  className="group rounded-2xl bg-[#F7F5EF] dark:bg-[#141B29] overflow-hidden flex flex-col justify-between transition-colors"
+                  className="group rounded-2xl bg-transparent border border-[#202B45]/25 dark:border-white/20 overflow-hidden flex flex-col justify-between transition-colors"
                 >
                   <div className="p-6 space-y-3">
                     <div className="flex items-center justify-between gap-2">
