@@ -864,7 +864,7 @@ export function ServicesPageContent() {
                     return (
                       <div
                         key={item.q}
-                        className="rounded-xl bg-[#F7F5EF] dark:bg-[#141B29] overflow-hidden"
+                        className="rounded-xl bg-[#E8EDFF] dark:bg-[#141B29] overflow-hidden"
                       >
                         <button
                           type="button"
@@ -898,7 +898,7 @@ export function ServicesPageContent() {
           </div>
 
           {/* Need Help Callback Pill */}
-          <div className="p-8 sm:p-10 rounded-2xl bg-[#F7F5EF] dark:bg-[#141B29] flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+          <div className="p-8 sm:p-10 rounded-2xl bg-[#E8EDFF] dark:bg-[#141B29] flex flex-col lg:flex-row lg:items-center justify-between gap-6">
             <div className="space-y-1">
               <h3 className="text-2xl sm:text-3xl font-bold font-display text-[#202B45] dark:text-white">
                 Need help? Fill the form and we will contact you.
