@@ -796,7 +796,7 @@ export function ServicesPageContent() {
       </section>
 
       {/* Dedicated Team Members */}
-      <section className="py-16 sm:py-20 bg-[#F7F5EF] dark:bg-[#0E1420]">
+      <section className="py-16 sm:py-20 bg-white dark:bg-[#0E1420]">
         <div className="w-[80%] mx-auto space-y-10">
           <div className="text-center max-w-3xl mx-auto space-y-2 mb-6 sm:mb-8">
             <div>
