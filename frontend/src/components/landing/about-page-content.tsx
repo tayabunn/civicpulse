@@ -725,22 +725,30 @@ export function AboutPageContent() {
                         <button
                           type="button"
                           onClick={() => setOpenFaq(isOpen ? null : idx)}
-                          className="w-full p-4 text-left flex items-center justify-between gap-3 font-semibold text-sm"
+                          aria-expanded={isOpen}
+                          className="w-full p-4 text-left flex items-center justify-between gap-3 font-semibold text-sm transition-colors"
                         >
-                          <span className={isOpen ? 'text-[#315CFF] dark:text-[#6280FF]' : 'text-[#202B45] dark:text-white'}>
+                          <span className={`transition-colors duration-200 ${isOpen ? 'text-[#315CFF] dark:text-[#6280FF]' : 'text-[#202B45] dark:text-white'}`}>
                             {item.q}
                           </span>
-                          {isOpen ? (
-                            <X size={16} className="shrink-0 text-[#315CFF]" />
-                          ) : (
-                            <Plus size={16} className="shrink-0 text-[#606B7D]" />
-                          )}
+                          <Plus
+                            size={16}
+                            className={`shrink-0 transition-transform duration-300 ease-out ${
+                              isOpen ? 'rotate-45 text-[#315CFF]' : 'rotate-0 text-[#606B7D]'
+                            }`}
+                          />
                         </button>
-                        {isOpen && (
-                          <div className="px-4 pb-4 text-sm text-[#4B5568] dark:text-slate-300 leading-relaxed">
-                            {item.a}
+                        <div
+                          className={`grid transition-[grid-template-rows,opacity] duration-300 ease-out ${
+                            isOpen ? 'grid-rows-[1fr] opacity-100' : 'grid-rows-[0fr] opacity-0'
+                          }`}
+                        >
+                          <div className="overflow-hidden">
+                            <div className="px-4 pb-4 text-sm text-[#4B5568] dark:text-slate-300 leading-relaxed">
+                              {item.a}
+                            </div>
                           </div>
-                        )}
+                        </div>
                       </div>
                     );
                   })}
