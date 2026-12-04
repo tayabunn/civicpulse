@@ -543,7 +543,7 @@ export function ServicesPageContent() {
       {/* 5. BEFORE YOU COME IN PERSON & COUNTER HOURS */}
       <section className="py-16 sm:py-20 bg-white dark:bg-[#0B0F17]">
         <div className="w-[80%] mx-auto space-y-10">
-          <div className="text-center max-w-3xl mx-auto space-y-2">
+          <div className="text-center max-w-5xl mx-auto space-y-2">
             <div>
               <span className="inline-flex items-center justify-center px-5 h-9 rounded-full border border-[#315CFF]/35 dark:border-[#315CFF]/45 bg-transparent text-[#315CFF] dark:text-[#6280FF] text-[16px] font-sans font-medium transition-colors">
                 In-Person Desk
@@ -552,21 +552,21 @@ export function ServicesPageContent() {
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold font-display text-brand-midnight dark:text-white tracking-tight transition-colors">
               Before You Come In Person
             </h2>
-            <p className="text-base sm:text-lg text-text-secondary dark:text-slate-300 leading-relaxed font-sans font-normal transition-colors">
+            <p className="text-base sm:text-lg text-text-secondary dark:text-slate-300 leading-relaxed font-sans font-normal transition-colors lg:whitespace-nowrap">
               Most ward office visits take one trip when you bring these four items. No appointment needed.
             </p>
           </div>
 
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-stretch">
             <div className="lg:col-span-6">
-              <div className="rounded-2xl bg-[#F7F5EF] dark:bg-[#141B29] divide-y divide-[#D5DAE3] dark:divide-[#232F46]">
+              <div className="h-full rounded-2xl bg-[#F7F5EF] dark:bg-[#141B29] divide-y divide-[#D5DAE3] dark:divide-[#232F46] flex flex-col justify-between">
               {[
                 { title: 'National ID / Photo ID', desc: 'NID, passport, or government-issued photo identification.' },
                 { title: 'Proof of Ward Address', desc: 'Utility bill or lease showing your Dhaka ward sector.' },
                 { title: 'Your Tracking Code', desc: 'The CP-code from your confirmation email or portal.' },
                 { title: 'Supporting Photo Evidence', desc: 'Geo-tagged photos or inspection notes for faster review.' },
               ].map((item) => (
-                <div key={item.title} className="p-4 flex items-start gap-3">
+                <div key={item.title} className="p-5 flex items-start gap-3 flex-1">
                   <div className="w-6 h-6 rounded-md bg-[#315CFF] text-white flex items-center justify-center shrink-0 mt-0.5">
                     <FileCheck2 size={14} />
                   </div>
@@ -580,7 +580,7 @@ export function ServicesPageContent() {
           </div>
 
           <div className="lg:col-span-6">
-            <div className="p-6 sm:p-8 rounded-2xl bg-[#F7F5EF] dark:bg-[#141B29] space-y-5">
+            <div className="h-full p-6 sm:p-8 rounded-2xl bg-[#F7F5EF] dark:bg-[#141B29] flex flex-col justify-between space-y-5">
               <div>
                 <span className="text-xs font-mono uppercase tracking-wider text-[#606B7D] dark:text-slate-400">
                   Civic Center • Nagar Bhaban &amp; DNCC
