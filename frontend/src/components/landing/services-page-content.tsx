@@ -5,7 +5,6 @@ import Image from 'next/image';
 import Link from 'next/link';
 import {
   ArrowRight,
-  ArrowLeft,
   Check,
   CheckCircle2,
   ChevronDown,
@@ -23,6 +22,8 @@ import {
   Building2,
 } from 'lucide-react';
 import { Button } from '../ui/button';
+import { InfiniteSlider } from '../ui/infinite-slider';
+import { Avatar, AvatarFallback, AvatarImage } from '../ui/avatar';
 
 const SERVICE_CARDS = [
   {
@@ -144,25 +145,130 @@ const REVIEWS = [
   {
     quote:
       'When a deep pothole opened near Asad Avenue before the monsoon, I pinned it on CivicPulse with a photo. Within 18 hours the Roads crew patched it and uploaded verified before-and-after proof.',
-    author: 'Tanima Chowdhury',
-    role: 'Mohammadpur Resident • Ward 31',
-    avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=400&q=80',
+    name: 'Tanima Chowdhury',
+    role: 'Resident',
+    company: 'Ward 31 • Mohammadpur',
+    image: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80',
   },
   {
     quote:
       'Having one unified board for streetlights, drainage, and waste requests eliminated endless phone calls. Neighborhood alerts keep our entire block informed in real time.',
-    author: 'Rafiqul Islam',
-    role: 'Dhanmondi Community Lead • Ward 15',
-    avatar: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=80',
+    name: 'Rafiqul Islam',
+    role: 'Community Lead',
+    company: 'Ward 15 • Dhanmondi',
+    image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80',
   },
   {
     quote:
       'As a municipal operations coordinator, automatic 50-meter duplicate detection and instant SLA escalation cut our triage backlog in half across all zones.',
-    author: 'Nusrat Jahan',
-    role: 'Urban Infrastructure Analyst • DNCC',
-    avatar: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80',
+    name: 'Nusrat Jahan',
+    role: 'Urban Infrastructure Analyst',
+    company: 'DNCC',
+    image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80',
+  },
+  {
+    quote:
+      'The before-and-after photo upload takes seconds. Dispatch sees the exact same proof citizens do, so there are no disputes over closed work orders anymore.',
+    name: 'Kamal Hossain',
+    role: 'Lead Field Electrician',
+    company: 'Streetlight Crew',
+    image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80',
+  },
+  {
+    quote:
+      'Our dispatch board finally matches reality. SLA timers, crew status, and ward-level dashboards live in one place instead of three spreadsheets.',
+    name: 'Sarah Rahman',
+    role: 'City Operations Director',
+    company: 'DNCC',
+    image: 'https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=200&q=80',
+  },
+  {
+    quote:
+      'Ward hotline calls dropped by half after residents started tracking their own tickets online. My team finally has time for the cases that really need a human.',
+    name: 'Farhana Ahmed',
+    role: 'Citizen Relations Coordinator',
+    company: 'Ward 22 • Mirpur',
+    image: 'https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=200&q=80',
+  },
+  {
+    quote:
+      'Verified repair proof with geo-tagged photos means every patched road is auditable, and nothing gets marked done twice by two different crews.',
+    name: 'Tariq Rahman',
+    role: 'Roads & Highways Manager',
+    company: 'DNCC',
+    image: 'https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=200&q=80',
+  },
+  {
+    quote:
+      'The missed waste pickup request took two minutes to file. The compactor arrived the next morning, and I could follow the status with a live tracking code.',
+    name: 'Ayesha Siddika',
+    role: 'Resident',
+    company: 'Ward 08 • Motijheel',
+    image: 'https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=200&q=80',
+  },
+  {
+    quote:
+      'Monsoon waterlogging used to mean phone calls that went nowhere. Now I can see the drain crew status update in real time until the water clears.',
+    name: 'Imran Hossain',
+    role: 'Resident',
+    company: 'Ward 19 • Uttara',
+    image: 'https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=200&q=80',
+  },
+  {
+    quote:
+      'The streetlight on our lane was dark for a week. I reported it after dinner and the crew had it glowing again by the next evening — with a photo of the new lamp to prove it.',
+    name: 'Sabrina Akter',
+    role: 'Resident',
+    company: 'Ward 45 • Gulshan',
+    image: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=80',
+  },
+  {
+    quote:
+      'Compactor routes are finally optimized around real complaints. Every missed pickup shows up on my board the moment a resident flags it, not two days later.',
+    name: 'Mahmudul Hasan',
+    role: 'Waste Management Supervisor',
+    company: 'DNCC',
+    image: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=200&q=80',
+  },
+  {
+    quote:
+      'Our drain was cleared two weeks before the monsoon because the ward dashboard showed it was overdue. That kind of foresight never happened with paper complaints.',
+    name: 'Roksana Begum',
+    role: 'Resident',
+    company: 'Ward 33 • Badda',
+    image: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=80',
+  },
+  {
+    quote:
+      'Constituent requests, crew progress, and ward budgets live in one dashboard. I can answer questions at community meetings with actual data instead of guesswork.',
+    name: 'Shahidul Alam',
+    role: 'Ward Councilor',
+    company: 'Ward 27 • Tejgaon',
+    image: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=200&q=80',
+  },
+  {
+    quote:
+      'The duplicate radar and map pins save my crews wasted trips every single day. We stopped showing up to two trucks fighting over the same pothole.',
+    name: 'Mehedi Hasan',
+    role: 'GIS Dispatch Officer',
+    company: 'DNCC',
+    image: 'https://images.unsplash.com/photo-1552058544-f2b08422138a?auto=format&fit=crop&w=200&q=80',
+  },
+  {
+    quote:
+      'A cracked footpath near my daughter\u2019s school was fixed within three days, and the before-and-after photos were waiting in my inbox. That is accountability I can actually see.',
+    name: 'Jannatul Ferdous',
+    role: 'Resident',
+    company: 'Ward 52 • Bashundhara',
+    image: 'https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=200&q=80',
   },
 ];
+
+const firstColumn = REVIEWS.slice(0, 3);
+const secondColumn = REVIEWS.slice(3, 6);
+const thirdColumn = REVIEWS.slice(6, 9);
+const fourthColumn = REVIEWS.slice(9, 12);
+const fifthColumn = REVIEWS.slice(12, 15);
 
 const TEAM_MEMBERS = [
   {
@@ -208,7 +314,6 @@ const SERVICE_FAQS = [
 
 export function ServicesPageContent() {
   const [searchQuery, setSearchQuery] = useState('');
-  const [reviewIndex, setReviewIndex] = useState(0);
   const [openFaq, setOpenFaq] = useState<number | null>(0);
   const [phone, setPhone] = useState('');
   const [callbackSent, setCallbackSent] = useState(false);
@@ -220,8 +325,6 @@ export function ServicesPageContent() {
       s.desc.toLowerCase().includes(searchQuery.toLowerCase()) ||
       s.tag.toLowerCase().includes(searchQuery.toLowerCase())
   );
-
-  const activeReview = REVIEWS[reviewIndex];
 
   const handleCallbackSubmit = (e: React.FormEvent) => {
     e.preventDefault();
@@ -632,46 +735,63 @@ export function ServicesPageContent() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-12 gap-10 items-center">
-            <div className="md:col-span-5">
-              <div className="relative h-80 sm:h-96 rounded-2xl overflow-hidden">
-                <Image
-                  src={activeReview.avatar}
-                  alt={activeReview.author}
-                  fill
-                  sizes="(max-width: 768px) 100vw, 40vw"
-                  className="object-cover object-top"
-                />
-              </div>
-            </div>
-            <div className="md:col-span-7 space-y-6">
-              <p className="text-base sm:text-lg text-[#4B5568] dark:text-slate-200 leading-relaxed">
-                &ldquo;{activeReview.quote}&rdquo;
-              </p>
-            <div>
-              <p className="font-bold text-[#202B45] dark:text-white">{activeReview.author}</p>
-              <p className="text-xs font-mono text-[#606B7D] dark:text-slate-400 mt-0.5">{activeReview.role}</p>
-            </div>
-            <div className="flex items-center gap-3">
-              <button
-                type="button"
-                aria-label="Previous review"
-                onClick={() => setReviewIndex((prev) => (prev - 1 + REVIEWS.length) % REVIEWS.length)}
-                className="w-10 h-10 rounded-full bg-[#315CFF] hover:bg-[#244BE0] text-white flex items-center justify-center transition-colors"
-              >
-                <ArrowLeft size={16} />
-              </button>
-              <button
-                type="button"
-                aria-label="Next review"
-                onClick={() => setReviewIndex((prev) => (prev + 1) % REVIEWS.length)}
-                className="w-10 h-10 rounded-full bg-[#315CFF] hover:bg-[#244BE0] text-white flex items-center justify-center transition-colors"
-              >
-                <ArrowRight size={16} />
-              </button>
-            </div>
+          <div
+            className="mt-4 flex h-[34rem] sm:h-[40rem] justify-center gap-4 overflow-hidden"
+            style={{
+              maskImage: 'linear-gradient(to bottom, transparent, black 25%, black 75%, transparent)',
+              WebkitMaskImage: 'linear-gradient(to bottom, transparent, black 25%, black 75%, transparent)',
+            }}
+          >
+            <InfiniteSlider direction="vertical" speed={30} speedOnHover={15} gap={24} className="min-w-0 flex-1">
+              {firstColumn.map((review) => (
+                <ReviewCard key={review.name} review={review} />
+              ))}
+            </InfiniteSlider>
+            <InfiniteSlider
+              direction="vertical"
+              speed={50}
+              speedOnHover={25}
+              gap={24}
+              className="hidden min-w-0 flex-1 sm:block"
+            >
+              {secondColumn.map((review) => (
+                <ReviewCard key={review.name} review={review} />
+              ))}
+            </InfiniteSlider>
+            <InfiniteSlider
+              direction="vertical"
+              speed={35}
+              speedOnHover={17}
+              gap={24}
+              className="hidden min-w-0 flex-1 md:block"
+            >
+              {thirdColumn.map((review) => (
+                <ReviewCard key={review.name} review={review} />
+              ))}
+            </InfiniteSlider>
+            <InfiniteSlider
+              direction="vertical"
+              speed={42}
+              speedOnHover={21}
+              gap={24}
+              className="hidden min-w-0 flex-1 lg:block"
+            >
+              {fourthColumn.map((review) => (
+                <ReviewCard key={review.name} review={review} />
+              ))}
+            </InfiniteSlider>
+            <InfiniteSlider
+              direction="vertical"
+              speed={28}
+              speedOnHover={14}
+              gap={24}
+              className="hidden min-w-0 flex-1 xl:block"
+            >
+              {fifthColumn.map((review) => (
+                <ReviewCard key={review.name} review={review} />
+              ))}
+            </InfiniteSlider>
           </div>
-        </div>
         </div>
       </section>
 
@@ -820,5 +940,31 @@ export function ServicesPageContent() {
         </div>
       </section>
     </div>
+  );
+}
+
+function ReviewCard({ review }: { review: (typeof REVIEWS)[number] }) {
+  const { quote, image, name, role, company } = review;
+  return (
+    <figure className="w-full rounded-2xl border border-[#C9D6FF] dark:border-[#232F46] bg-[#E8EDFF] dark:bg-[#141B29] p-5 shadow-[0_8px_28px_rgba(49,92,255,0.08)]">
+      <blockquote className="text-sm leading-relaxed text-[#4B5568] dark:text-slate-300">
+        &ldquo;{quote}&rdquo;
+      </blockquote>
+      <figcaption className="mt-5 flex items-center gap-3">
+        <Avatar className="size-9">
+          <AvatarImage alt={`${name}'s profile picture`} src={image} />
+          <AvatarFallback>{name.charAt(0)}</AvatarFallback>
+        </Avatar>
+        <div className="flex min-w-0 flex-col">
+          <cite className="not-italic text-sm font-semibold leading-5 text-[#202B45] dark:text-white">
+            {name}
+          </cite>
+          <span className="text-xs leading-5 text-[#606B7D] dark:text-slate-400">
+            {role}
+            {company && `, ${company}`}
+          </span>
+        </div>
+      </figcaption>
+    </figure>
   );
 }
