@@ -736,32 +736,37 @@ export function ServicesPageContent() {
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4 items-start">
-              {SERVICE_FAQS.map((item, idx) => {
-                const isOpen = openFaq === idx;
-                return (
-                  <div
-                    key={item.q}
-                    className="rounded-xl bg-[#F7F5EF] dark:bg-[#141B29] overflow-hidden"
-                  >
-                    <button
-                      type="button"
-                      onClick={() => setOpenFaq(isOpen ? null : idx)}
-                      className="w-full p-4 text-left flex items-center justify-between gap-3 font-semibold text-sm text-[#202B45] dark:text-white"
-                    >
-                      <span>{item.q}</span>
-                      <ChevronDown
-                        size={16}
-                        className={`shrink-0 transition-transform ${isOpen ? 'rotate-180 text-[#315CFF]' : ''}`}
-                      />
-                    </button>
-                    {isOpen && (
-                      <div className="px-4 pb-4 text-sm text-[#4B5568] dark:text-slate-300 leading-relaxed">
-                        {item.a}
+              {[0, 1].map((col) => (
+                <div key={col} className="flex flex-col gap-4">
+                  {SERVICE_FAQS.map((item, idx) => {
+                    if (idx % 2 !== col) return null;
+                    const isOpen = openFaq === idx;
+                    return (
+                      <div
+                        key={item.q}
+                        className="rounded-xl bg-[#F7F5EF] dark:bg-[#141B29] overflow-hidden"
+                      >
+                        <button
+                          type="button"
+                          onClick={() => setOpenFaq(isOpen ? null : idx)}
+                          className="w-full p-4 text-left flex items-center justify-between gap-3 font-semibold text-sm text-[#202B45] dark:text-white"
+                        >
+                          <span>{item.q}</span>
+                          <ChevronDown
+                            size={16}
+                            className={`shrink-0 transition-transform ${isOpen ? 'rotate-180 text-[#315CFF]' : ''}`}
+                          />
+                        </button>
+                        {isOpen && (
+                          <div className="px-4 pb-4 text-sm text-[#4B5568] dark:text-slate-300 leading-relaxed">
+                            {item.a}
+                          </div>
+                        )}
                       </div>
-                    )}
-                  </div>
-                );
-              })}
+                    );
+                  })}
+                </div>
+              ))}
             </div>
           </div>
 
