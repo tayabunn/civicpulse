@@ -838,10 +838,10 @@ export function ServicesPageContent() {
       </section>
 
       {/* 7. COMMON QUESTIONS + NEED HELP CALLBACK */}
-      <section className="py-16 sm:py-20 bg-white dark:bg-[#0B0F17] border-t border-[#D5DAE3] dark:border-[#232F46]">
+      <section className="py-16 sm:py-20 bg-white dark:bg-[#0B0F17]">
         <div className="w-[80%] mx-auto space-y-14">
           <div className="space-y-8">
-            <div className="text-center max-w-3xl mx-auto space-y-2 mb-6 sm:mb-8">
+            <div className="text-center max-w-3xl xl:max-w-none mx-auto space-y-2 mb-6 sm:mb-8">
               <div>
                 <span className="inline-flex items-center justify-center px-5 h-9 rounded-full border border-[#315CFF]/35 dark:border-[#315CFF]/45 bg-transparent text-[#315CFF] dark:text-[#6280FF] text-[16px] font-sans font-medium transition-colors">
                   FAQs
@@ -850,7 +850,7 @@ export function ServicesPageContent() {
               <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold font-display text-brand-midnight dark:text-white tracking-tight transition-colors">
                 Common Questions
               </h2>
-              <p className="text-base sm:text-lg text-text-secondary dark:text-slate-300 leading-relaxed font-sans font-normal transition-colors">
+              <p className="text-base sm:text-lg text-text-secondary dark:text-slate-300 leading-relaxed font-sans font-normal transition-colors xl:whitespace-nowrap">
                 Quick answers about SLA turnaround times, duplicate detection, and verified field repair proof.
               </p>
             </div>
