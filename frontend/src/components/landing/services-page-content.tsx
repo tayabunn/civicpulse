@@ -106,7 +106,7 @@ const COUNTERS = [
     num: '03 / 04',
     title: 'Access',
     subtitle: 'Role-based portals for municipal teams.',
-    theme: 'bg-white dark:bg-[#141B29] text-[#202B45] dark:text-white border-[#D5DAE3] dark:border-[#232F46]',
+    theme: 'bg-[#F7F5EF] dark:bg-[#141B29] text-[#202B45] dark:text-white border-[#D5DAE3] dark:border-[#232F46]',
     linkClass: 'text-[#315CFF] dark:text-[#6280FF] hover:underline border-[#E2E5ED] dark:border-[#232F46]',
     items: [
       { label: 'Citizen reporting hub', href: '/portals' },
@@ -438,9 +438,9 @@ export function ServicesPageContent() {
       </section>
 
       {/* 3. FOUR COUNTERS. PICK YOURS. */}
-      <section className="py-16 sm:py-20 bg-[#F7F5EF] dark:bg-[#0B0F17]">
+      <section className="py-16 sm:py-20 bg-white dark:bg-[#0B0F17]">
         <div className="w-[80%] mx-auto space-y-10">
-          <div className="text-center max-w-3xl mx-auto space-y-2 mb-6 sm:mb-8">
+          <div className="text-center max-w-5xl mx-auto space-y-2 mb-6 sm:mb-8">
             <div>
               <span className="inline-flex items-center justify-center px-5 h-9 rounded-full border border-[#315CFF]/35 dark:border-[#315CFF]/45 bg-transparent text-[#315CFF] dark:text-[#6280FF] text-[16px] font-sans font-medium transition-colors">
                 Pick a Counter
@@ -449,7 +449,7 @@ export function ServicesPageContent() {
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold font-display text-brand-midnight dark:text-white tracking-tight transition-colors">
               Four Counters. Pick Yours.
             </h2>
-            <p className="text-base sm:text-lg text-text-secondary dark:text-slate-300 leading-relaxed font-sans font-normal transition-colors">
+            <p className="text-base sm:text-lg text-text-secondary dark:text-slate-300 leading-relaxed font-sans font-normal transition-colors lg:whitespace-nowrap">
               Choose whether you want to report a new hazard, track an ongoing repair, access your role portal, or find ward hotlines.
             </p>
           </div>
@@ -485,7 +485,7 @@ export function ServicesPageContent() {
       </section>
 
       {/* 4. TODAY AT THE COUNTER (SLA & TURNAROUND TABLE) */}
-      <section className="py-16 sm:py-20 bg-[#202B45] dark:bg-[#0E1420] text-white">
+      <section className="py-16 sm:py-20 bg-[#202B45] dark:bg-[#0B0F17] text-white">
         <div className="w-[80%] mx-auto space-y-8">
           <div className="text-center max-w-4xl mx-auto space-y-2 mb-6 sm:mb-8">
             <div>
@@ -501,16 +501,16 @@ export function ServicesPageContent() {
             </p>
           </div>
 
-          <div className="rounded-2xl bg-[#182238] dark:bg-[#141B29] overflow-hidden">
+          <div className="rounded-2xl bg-[#141B29] dark:bg-[#1B2435] overflow-hidden">
             <div className="overflow-x-auto">
               <table className="w-full text-left border-collapse">
                 <thead>
                   <tr className="border-b border-white/10 text-[11px] font-mono uppercase text-slate-400">
                     <th className="py-3.5 px-5">Code</th>
                     <th className="py-3.5 px-5">Service</th>
-                    <th className="py-3.5 px-5">Takes</th>
-                    <th className="py-3.5 px-5">Costs</th>
-                    <th className="py-3.5 px-5 text-right">Where</th>
+                    <th className="py-3.5 px-5 text-center">Takes</th>
+                    <th className="py-3.5 px-5 text-center">Costs</th>
+                    <th className="py-3.5 px-5 text-center">Where</th>
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-white/10 text-sm">
@@ -518,9 +518,9 @@ export function ServicesPageContent() {
                     <tr key={row.code} className="hover:bg-white/5 transition-colors">
                       <td className="py-3.5 px-5 font-mono text-xs text-slate-400">{row.code}</td>
                       <td className="py-3.5 px-5 font-semibold text-white">{row.service}</td>
-                      <td className="py-3.5 px-5 text-slate-300">{row.takes}</td>
-                      <td className="py-3.5 px-5 text-slate-300">{row.costs}</td>
-                      <td className="py-3.5 px-5 text-right">
+                      <td className="py-3.5 px-5 text-center text-slate-300">{row.takes}</td>
+                      <td className="py-3.5 px-5 text-center text-slate-300">{row.costs}</td>
+                      <td className="py-3.5 px-5 text-center">
                         <span
                           className={`inline-block px-2.5 py-1 rounded-lg text-[11px] font-mono font-bold ${
                             row.where === 'ONLINE'
