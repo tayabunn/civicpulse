@@ -616,41 +616,41 @@ export function ServicesPageContent() {
       </section>
 
       {/* 6. CITIZEN REVIEWS & DEDICATED TEAM */}
-      <section className="py-16 sm:py-20 bg-[#0B0F17] text-white">
+      <section className="py-16 sm:py-20 bg-white dark:bg-[#0B0F17] text-[#202B45] dark:text-white transition-colors">
         <div className="w-[80%] mx-auto space-y-10">
           <div className="text-center max-w-3xl mx-auto space-y-2">
             <div>
-              <span className="inline-flex items-center justify-center px-5 h-9 rounded-full border border-[#e2fa6b]/45 bg-transparent text-[#e2fa6b] text-[16px] font-sans font-medium transition-colors">
+              <span className="inline-flex items-center justify-center px-5 h-9 rounded-full border border-[#315CFF]/35 dark:border-[#e2fa6b]/45 bg-transparent text-[#315CFF] dark:text-[#e2fa6b] text-[16px] font-sans font-medium transition-colors">
                 Testimonials
               </span>
             </div>
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold font-display text-white tracking-tight transition-colors">
+            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold font-display text-[#202B45] dark:text-white tracking-tight transition-colors">
               Citizen Reviews
             </h2>
-            <p className="text-base sm:text-lg text-slate-300 leading-relaxed font-sans font-normal transition-colors">
+            <p className="text-base sm:text-lg text-[#4B5568] dark:text-slate-300 leading-relaxed font-sans font-normal transition-colors">
               Verified stories from Dhaka residents and municipal coordinators using CivicPulse every day.
             </p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-12 gap-10 items-center">
             <div className="md:col-span-5">
-              <div className="relative h-80 sm:h-96 rounded-2xl overflow-hidden border border-white/10 shadow-2xl">
+              <div className="relative h-80 sm:h-96 rounded-2xl overflow-hidden">
                 <Image
                   src={activeReview.avatar}
                   alt={activeReview.author}
                   fill
                   sizes="(max-width: 768px) 100vw, 40vw"
-                  className="object-cover"
+                  className="object-cover object-top"
                 />
               </div>
             </div>
             <div className="md:col-span-7 space-y-6">
-              <p className="text-base sm:text-lg text-slate-200 leading-relaxed">
+              <p className="text-base sm:text-lg text-[#4B5568] dark:text-slate-200 leading-relaxed">
                 &ldquo;{activeReview.quote}&rdquo;
               </p>
             <div>
-              <p className="font-bold text-white">{activeReview.author}</p>
-              <p className="text-xs font-mono text-slate-400 mt-0.5">{activeReview.role}</p>
+              <p className="font-bold text-[#202B45] dark:text-white">{activeReview.author}</p>
+              <p className="text-xs font-mono text-[#606B7D] dark:text-slate-400 mt-0.5">{activeReview.role}</p>
             </div>
             <div className="flex items-center gap-3">
               <button
