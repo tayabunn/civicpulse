@@ -816,7 +816,7 @@ export function ServicesPageContent() {
             {TEAM_MEMBERS.map((member) => (
               <div
                 key={member.name}
-                className="rounded-2xl bg-white dark:bg-[#141B29] overflow-hidden"
+                className="rounded-2xl bg-[#202B45] dark:bg-[#141B29] overflow-hidden"
               >
                 <div className="relative h-60 w-full">
                   <Image
@@ -828,8 +828,8 @@ export function ServicesPageContent() {
                   />
                 </div>
                 <div className="p-4 text-center">
-                  <h3 className="font-bold text-[#202B45] dark:text-white">{member.name}</h3>
-                  <p className="text-xs text-[#606B7D] dark:text-slate-400 mt-0.5">{member.role}</p>
+                  <h3 className="font-bold text-white">{member.name}</h3>
+                  <p className="text-xs text-[#C7D0E0] dark:text-slate-400 mt-0.5">{member.role}</p>
                 </div>
               </div>
             ))}
