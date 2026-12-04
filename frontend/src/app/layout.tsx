@@ -29,8 +29,8 @@ export const metadata: Metadata = {
   description: 'Enterprise GovTech platform for municipal issue tracking, department triage, and field maintenance.',
   icons: {
     icon: [
+      { url: '/favicon.svg?v=2', type: 'image/svg+xml' },
       { url: '/favicon.ico', sizes: '32x32' },
-      { url: '/favicon.svg', type: 'image/svg+xml' },
       { url: '/icon.png', sizes: '32x32', type: 'image/png' },
     ],
     apple: [
