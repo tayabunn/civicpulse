@@ -566,19 +566,26 @@ export function FeaturesPageContent() {
                       <button
                         type="button"
                         onClick={() => setOpenFaq(isOpen ? null : idx)}
-                        className="w-full p-4 text-left flex items-center justify-between gap-3 font-semibold text-sm text-[#202B45] dark:text-white"
+                        aria-expanded={isOpen}
+                        className="w-full p-4 text-left flex items-center justify-between gap-3 font-semibold text-sm text-[#202B45] dark:text-white transition-colors"
                       >
                         <span>{item.q}</span>
                         <ChevronDown
                           size={16}
-                          className={`shrink-0 transition-transform ${isOpen ? 'rotate-180 text-[#315CFF]' : ''}`}
+                          className={`shrink-0 transition-transform duration-300 ease-out ${isOpen ? 'rotate-180 text-[#315CFF]' : ''}`}
                         />
                       </button>
-                      {isOpen && (
-                        <div className="px-4 pb-4 text-sm text-[#4B5568] dark:text-slate-300 leading-relaxed">
-                          {item.a}
+                      <div
+                        className={`grid transition-[grid-template-rows,opacity] duration-300 ease-out ${
+                          isOpen ? 'grid-rows-[1fr] opacity-100' : 'grid-rows-[0fr] opacity-0'
+                        }`}
+                      >
+                        <div className="overflow-hidden">
+                          <div className="px-4 pb-4 text-sm text-[#4B5568] dark:text-slate-300 leading-relaxed">
+                            {item.a}
+                          </div>
                         </div>
-                      )}
+                      </div>
                     </div>
                   );
                 })}
