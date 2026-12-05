@@ -516,35 +516,45 @@ export function PortalsPageContent() {
               </p>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-              {PORTAL_FAQS.map((item, idx) => {
-                const isOpen = openFaq === idx;
-                return (
-                  <div
-                    key={item.q}
-                    className="rounded-lg bg-white dark:bg-[#141B29] overflow-hidden"
-                  >
-                    <button
-                      type="button"
-                      onClick={() => setOpenFaq(isOpen ? null : idx)}
-                      className="w-full p-4 text-left flex items-center justify-between gap-3 font-semibold text-sm"
-                    >
-                      <span className={isOpen ? 'text-[#315CFF] dark:text-[#6280FF]' : 'text-[#202B45] dark:text-white'}>
-                        {item.q}
-                      </span>
-                      <ChevronDown
-                        size={16}
-                        className={`shrink-0 transition-transform ${isOpen ? 'rotate-180 text-[#315CFF]' : 'text-[#606B7D]'}`}
-                      />
-                    </button>
-                    {isOpen && (
-                      <div className="px-4 pb-4 text-sm text-[#4B5568] dark:text-slate-300 leading-relaxed">
-                        {item.a}
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 items-start">
+              {[0, 1].map((col) => (
+                <div key={col} className="flex flex-col gap-4">
+                  {PORTAL_FAQS.map((item, idx) => {
+                    if (idx % 2 !== col) return null;
+                    const isOpen = openFaq === idx;
+                    return (
+                      <div
+                        key={item.q}
+                        className="rounded-xl bg-[#202B45] dark:bg-[#141B29] overflow-hidden"
+                      >
+                        <button
+                          type="button"
+                          onClick={() => setOpenFaq(isOpen ? null : idx)}
+                          aria-expanded={isOpen}
+                          className="w-full p-4 text-left flex items-center justify-between gap-3 font-semibold text-sm text-white transition-colors"
+                        >
+                          <span>{item.q}</span>
+                          <ChevronDown
+                            size={16}
+                            className={`shrink-0 transition-transform duration-300 ease-out ${isOpen ? 'rotate-180 text-[#e2fa6b]' : 'text-white/80'}`}
+                          />
+                        </button>
+                        <div
+                          className={`grid transition-[grid-template-rows,opacity] duration-300 ease-out ${
+                            isOpen ? 'grid-rows-[1fr] opacity-100' : 'grid-rows-[0fr] opacity-0'
+                          }`}
+                        >
+                          <div className="overflow-hidden">
+                            <div className="px-4 pb-4 text-sm text-white/85 leading-relaxed">
+                              {item.a}
+                            </div>
+                          </div>
+                        </div>
                       </div>
-                    )}
-                  </div>
-                );
-              })}
+                    );
+                  })}
+                </div>
+              ))}
             </div>
           </div>
 
