@@ -898,13 +898,13 @@ export function ServicesPageContent() {
           </div>
 
           {/* Need Help Callback Pill */}
-          <div className="p-8 sm:p-10 rounded-2xl bg-[#E8EDFF] dark:bg-[#141B29] flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+          <div className="p-8 sm:p-10 rounded-2xl bg-[#305DFF] dark:bg-[#141B29] flex flex-col lg:flex-row lg:items-center justify-between gap-6">
             <div className="space-y-1">
-              <h3 className="text-2xl sm:text-3xl font-bold font-display text-[#202B45] dark:text-white">
+              <h3 className="text-2xl sm:text-3xl font-bold font-display text-white">
                 Need help? Fill the form and we will contact you.
               </h3>
-              <p className="text-sm text-[#606B7D] dark:text-slate-400 flex items-center gap-1.5">
-                <ShieldCheck size={14} className="text-emerald-600" />
+              <p className="text-sm text-[#E8EDFF] dark:text-slate-400 flex items-center gap-1.5">
+                <ShieldCheck size={14} className="text-[#E8EDFF]" />
                 Direct callback from CivicPulse Municipal Dispatch Support.
               </p>
             </div>
