@@ -353,36 +353,37 @@ export function PortalsPageContent() {
       </section>
 
       <section id="access-guide" className="py-16 sm:py-20 bg-[#F7F5F0] dark:bg-[#0E1420]">
-        <div className="w-[80%] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
-          <div className="lg:col-span-6 space-y-6">
-            <div className="space-y-2">
-              <div>
-                <span className="inline-flex items-center justify-center px-5 h-9 rounded-full border border-[#315CFF]/35 dark:border-[#315CFF]/45 bg-transparent text-[#315CFF] dark:text-[#6280FF] text-[16px] font-sans font-medium">
-                  Access Guide
-                </span>
-              </div>
-              <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold font-display text-[#202B45] dark:text-white tracking-tight">
-                From Sign-Up to Sign-Off
-              </h2>
-              <p className="text-base sm:text-lg text-[#4B5568] dark:text-slate-300 leading-relaxed">
-                Getting into the right workspace takes minutes, and every step is designed to protect public records.
-              </p>
+        <div className="w-[80%] mx-auto space-y-10">
+          <div className="text-center max-w-3xl mx-auto space-y-2 mb-6 sm:mb-8">
+            <div>
+              <span className="inline-flex items-center justify-center px-5 h-9 rounded-full border border-[#315CFF]/35 dark:border-[#315CFF]/45 bg-transparent text-[#315CFF] dark:text-[#6280FF] text-[16px] font-sans font-medium">
+                Access Guide
+              </span>
             </div>
-
-            <div className="divide-y divide-[#D5DAE3] dark:divide-[#232F46]">
-              {ACCESS_STEPS.map((step) => (
-                <div key={step.num} className="py-4 flex items-start gap-4">
-                  <span className="w-8 h-8 rounded-full border border-[#315CFF]/40 text-[#315CFF] dark:text-[#6280FF] font-mono font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">
-                    {step.num}
-                  </span>
-                  <div>
-                    <h3 className="text-base font-bold text-[#202B45] dark:text-white">{step.title}</h3>
-                    <p className="text-sm text-[#4B5568] dark:text-slate-300 mt-0.5 leading-relaxed">{step.desc}</p>
-                  </div>
-                </div>
-              ))}
-            </div>
+            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold font-display text-[#202B45] dark:text-white tracking-tight">
+              From Sign-Up to Sign-Off
+            </h2>
+            <p className="text-base sm:text-lg text-[#4B5568] dark:text-slate-300 leading-relaxed">
+              Getting into the right workspace takes minutes, and every step is designed to protect public records.
+            </p>
           </div>
+
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+            <div className="lg:col-span-6">
+              <div className="divide-y divide-[#D5DAE3] dark:divide-[#232F46]">
+                {ACCESS_STEPS.map((step) => (
+                  <div key={step.num} className="py-4 flex items-start gap-4">
+                    <span className="w-8 h-8 rounded-full border border-[#315CFF]/40 text-[#315CFF] dark:text-[#6280FF] font-mono font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">
+                      {step.num}
+                    </span>
+                    <div>
+                      <h3 className="text-base font-bold text-[#202B45] dark:text-white">{step.title}</h3>
+                      <p className="text-sm text-[#4B5568] dark:text-slate-300 mt-0.5 leading-relaxed">{step.desc}</p>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
 
           <div className="lg:col-span-6 space-y-4">
             <div className="p-6 sm:p-7 rounded-2xl bg-[#202B45] dark:bg-[#141B29] text-white space-y-5">
@@ -441,6 +442,7 @@ export function PortalsPageContent() {
               </div>
             </div>
           </div>
+        </div>
         </div>
       </section>
 
