@@ -150,7 +150,7 @@ export default function CitizenReportsPage() {
           issues.map((issue) => (
             <Card
               key={issue.id}
-              className="flex flex-col justify-between rounded-2xl bg-white dark:bg-[#141B29] border-[#D5DAE3] dark:border-[#232F46] hover:shadow-sm transition-all hover:border-[#315CFF] dark:hover:border-[#6280FF] group overflow-hidden p-0"
+              className="flex flex-col justify-between rounded-2xl bg-white dark:bg-[#141B29] border border-[#D5DAE3] dark:border-[#232F46] hover:shadow-sm transition-all hover:border-[#315CFF] dark:hover:border-[#6280FF] group overflow-hidden p-0"
             >
               <div className="p-5 space-y-3">
                 <div className="flex items-center justify-between gap-2">
