@@ -80,7 +80,12 @@ export default function DashboardLayout({
   }
 
   return (
-    <div className="min-h-screen bg-background">
+    <div
+      className={cn(
+        'min-h-screen',
+        pathname.startsWith('/citizen') ? 'bg-white dark:bg-[#0B0F17]' : 'bg-background'
+      )}
+    >
       <Sidebar />
       <div
         className={cn(
