@@ -182,7 +182,7 @@ export default function CitizenDashboardPage() {
         </div>
 
         <div className="flex items-center gap-2 shrink-0">
-          <span className="text-xs font-medium text-[#606B7D] dark:text-slate-400">Ward:</span>
+          <span className="text-sm font-medium text-[#606B7D] dark:text-slate-400">Ward:</span>
           <div className="relative flex items-center">
             <select
               value={selectedWard}
