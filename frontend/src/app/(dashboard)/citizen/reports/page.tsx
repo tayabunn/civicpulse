@@ -80,7 +80,7 @@ export default function CitizenReportsPage() {
         <Link href="/citizen/create">
           <button
             type="button"
-            className="inline-flex items-center justify-center gap-2 px-5 h-11 rounded-full bg-[#e2fa6b] hover:bg-[#d5f055] text-[#202B45] text-sm font-bold shadow-sm transition-colors"
+            className="inline-flex items-center justify-center gap-2 px-5 h-11 rounded-full bg-[#e2fa6b] hover:bg-[#315CFF] hover:text-white text-[#202B45] text-sm font-bold shadow-sm transition-colors"
           >
             <PlusCircle size={16} /> Report Another Issue
           </button>
