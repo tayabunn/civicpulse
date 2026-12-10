@@ -32,6 +32,7 @@ import {
   ThumbsUp,
   Award,
   BellRing,
+  ChevronDown,
 } from 'lucide-react';
 import { Issue } from '@/types';
 
@@ -182,18 +183,24 @@ export default function CitizenDashboardPage() {
 
         <div className="flex items-center gap-2 shrink-0">
           <span className="text-xs font-medium text-[#606B7D] dark:text-slate-400">Ward:</span>
-          <select
-            value={selectedWard}
-            onChange={(e) => handleWardChange(e.target.value)}
-            aria-label="Select neighborhood ward"
-            className="px-3 py-1.5 rounded-lg bg-[#F7F5EF] dark:bg-[#1B2435] border border-[#D5DAE3] dark:border-[#232F46] text-sm font-semibold text-[#202B45] dark:text-white focus:outline-none focus:ring-2 focus:ring-[#315CFF]"
-          >
-            {DHAKA_WARDS.map((ward) => (
-              <option key={ward} value={ward}>
-                {ward}
-              </option>
-            ))}
-          </select>
+          <div className="relative flex items-center">
+            <select
+              value={selectedWard}
+              onChange={(e) => handleWardChange(e.target.value)}
+              aria-label="Select neighborhood ward"
+              className="appearance-none pl-3 pr-9 py-1.5 rounded bg-transparent border border-[#D5DAE3] dark:border-[#232F46] text-sm font-semibold text-[#202B45] dark:text-white focus:outline-none focus:ring-2 focus:ring-[#315CFF] cursor-pointer"
+            >
+              {DHAKA_WARDS.map((ward) => (
+                <option key={ward} value={ward} className="bg-white dark:bg-[#141B29]">
+                  {ward}
+                </option>
+              ))}
+            </select>
+            <ChevronDown
+              size={14}
+              className="pointer-events-none absolute right-3 text-[#202B45] dark:text-white"
+            />
+          </div>
         </div>
       </div>
 
