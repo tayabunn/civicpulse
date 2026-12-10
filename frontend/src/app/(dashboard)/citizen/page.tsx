@@ -188,7 +188,7 @@ export default function CitizenDashboardPage() {
               value={selectedWard}
               onChange={(e) => handleWardChange(e.target.value)}
               aria-label="Select neighborhood ward"
-              className="appearance-none pl-3 pr-9 py-1.5 rounded bg-transparent border border-[#D5DAE3] dark:border-[#232F46] text-sm font-semibold text-[#202B45] dark:text-white focus:outline-none focus:ring-2 focus:ring-[#315CFF] cursor-pointer"
+              className="appearance-none pl-3 pr-9 py-1.5 rounded-sm bg-transparent border border-[#D5DAE3] dark:border-[#232F46] text-sm font-semibold text-[#202B45] dark:text-white focus:outline-none focus:ring-2 focus:ring-[#315CFF] cursor-pointer"
             >
               {DHAKA_WARDS.map((ward) => (
                 <option key={ward} value={ward} className="bg-white dark:bg-[#141B29]">
